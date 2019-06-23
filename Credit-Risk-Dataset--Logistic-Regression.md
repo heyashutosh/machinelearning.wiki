@@ -29,3 +29,4 @@ memory usage: 57.6+ KB`
 ![](https://screenpresso.com/=SBDKg)
 
 If you want to learn more, please check our details guide on: [Logistic regression using python]
+https://www.hdfstutorial.com/blog/logistic-regression-in-python/

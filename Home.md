@@ -1,1 +1,1 @@
-Welcome to the machinelearning wiki!
+Get the details of all our projects, their custom details, result and much more.

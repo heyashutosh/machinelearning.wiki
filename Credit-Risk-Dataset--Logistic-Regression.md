@@ -25,3 +25,4 @@ dtypes: float64(1), int64(3), object(8)
 memory usage: 57.6+ KB`
 
 **Observation:** After analysis, the accuracy of the model is around 80% which is a decent result. That means out of 100 customers, we are correctly able to predict the loan status of 80 customers which can be great help to the bank.
+![](https://screenpresso.com/=SBDKg)
